@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SplitSwipe</string>
+    <string name="app_tagline">Two-finger split screen gesture</string>
+
+    <string name="split_service_name">SplitSwipe</string>
+    <string name="split_service_desc">Put the current app into or out of split screen with the two-finger swipe-up gesture.</string>
+
+    <string name="split_gesture_title">Split screen gesture</string>
+    <string name="split_gesture_desc">Swipe up with 2 fingers from the bottom to split or unsplit the current app.</string>
+
+    <string name="haptics_title">Haptic feedback</string>
+    <string name="haptics_desc">Vibrate when the split gesture triggers.</string>
+
+    <string name="shizuku_ready_title">Shizuku connected</string>
+    <string name="shizuku_ready_desc">Ready to bind the accessibility gesture and toggle split screen via WMShell.</string>
+
+    <string name="shizuku_permission_title">Shizuku access required</string>
+    <string name="shizuku_permission_desc">SplitSwipe uses Shizuku to bind the two-finger gesture and toggle split screen.</string>
+
+    <string name="shizuku_not_running_title">Shizuku is not running</string>
+    <string name="shizuku_not_running_desc">Start Shizuku first so SplitSwipe can bind the gesture and control split screen.</string>
+
+    <string name="shizuku_not_installed_title">Shizuku is not installed</string>
+    <string name="shizuku_not_installed_desc">Install and start Shizuku to use SplitSwipe.</string>
+
+    <string name="action_grant_shizuku">Grant Shizuku access</string>
+    <string name="action_open_shizuku">Open Shizuku</string>
+    <string name="action_get_shizuku">Get Shizuku</string>
+
+    <string name="usage_footnote">Shizuku must stay running in the background for the swipe gesture to toggle split screen.</string>
+</resources>
